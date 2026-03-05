@@ -1,0 +1,61 @@
+# WordPress core files (download separately via installer)
+wordpress/wp-admin/
+wordpress/wp-includes/
+wordpress/wp-login.php
+wordpress/wp-cron.php
+wordpress/wp-blog-header.php
+wordpress/wp-load.php
+wordpress/wp-mail.php
+wordpress/wp-settings.php
+wordpress/wp-signup.php
+wordpress/wp-trackback.php
+wordpress/xmlrpc.php
+wordpress/index.php
+wordpress/license.txt
+wordpress/readme.html
+wordpress/wp-activate.php
+wordpress/wp-comments-post.php
+wordpress/wp-links-opml.php
+
+# Sensitive WordPress config (copy from wp-config-sample.php)
+wordpress/wp-config.php
+
+# WooCommerce and other plugins (install from wordpress.org)
+wordpress/wp-content/plugins/woocommerce/
+wordpress/wp-content/plugins/*/
+
+# User-uploaded media
+wordpress/wp-content/uploads/
+
+# WooCommerce cache/log files
+wordpress/wp-content/cache/
+wordpress/wp-content/wflogs/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editor directories
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Node (if build tools are added later)
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Composer (if added later)
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.*.local
